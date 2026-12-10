@@ -1,12 +1,12 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Feui11e 的知识花园
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: zh-CN
   baseUrl: feui11e.github.io/Feui11e-Knowledge-Garden
   ignorePatterns:
     - private
@@ -109,7 +109,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: default
+      theme: Minimal
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
